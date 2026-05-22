@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,500;0,600;0,700;0,800;1,700&family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200');
+@import "tailwindcss";
+
+@theme {
+  --color-on-surface-variant: #c2c9bb;
+  --color-primary: #a1d494;
+  --color-tertiary-container: #932c00;
+  --color-tertiary-fixed-dim: #ffb59d;
+  --color-surface-bright: #373a3b;
+  --color-surface-variant: #323536;
+  --color-background: #111415;
+  --color-on-error: #690005;
+  --color-primary-fixed-dim: #a1d494;
+  --color-on-secondary-fixed-variant: #324768;
+  --color-primary-fixed: #bcf0ae;
+  --color-on-secondary-container: #a0b6dd;
+  --color-inverse-surface: #e1e3e4;
+  --color-surface-container-high: #282a2b;
+  --color-surface: #111415;
+  --color-on-primary-fixed-variant: #23501e;
+  --color-error-container: #93000a;
+  --color-surface-container-highest: #323536;
+  --color-outline-variant: #42493e;
+  --color-on-secondary-fixed: #021c3a;
+  --color-outline: #8c9387;
+  --color-secondary-fixed-dim: #b2c7ef;
+  --color-on-primary-fixed: #002201;
+  --color-primary-container: #2d5a27;
+  --color-secondary: #b2c7ef;
+  --color-on-tertiary-fixed: #390c00;
+  --color-surface-dim: #111415;
+  --color-on-surface: #e1e3e4;
+  --color-on-tertiary-fixed-variant: #832600;
+  --color-tertiary: #ffb59d;
+  --color-surface-container-lowest: #0c0f10;
+  --color-error: #ffb4ab;
+  --color-tertiary-fixed: #ffdbd0;
+  --color-secondary-container: #324768;
+  --color-on-background: #e1e3e4;
+  --color-surface-tint: #a1d494;
+  --color-inverse-primary: #3b6934;
+  --color-secondary-fixed: #d5e3ff;
+  --color-surface-container-low: #191c1d;
+  --color-on-primary-container: #9dd090;
+  --color-on-tertiary-container: #ffaf95;
+  --color-on-secondary: #1a3150;
+  --color-on-tertiary: #5d1900;
+  --color-on-primary: #0a3909;
+  --color-surface-container: #1d2021;
+  --color-inverse-on-surface: #2e3132;
+  --color-on-error-container: #ffdad6;
+
+  --font-sans: 'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif;
+  --font-headline: 'Barlow Condensed', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom Sports theme utilities */
+.glass-panel {
+  background: rgba(10, 35, 66, 0.7);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  border-left: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.stadium-gradient {
+  background: linear-gradient(to bottom, #a1d494, #2d5a27);
+}
+
+.strike-zone-grid {
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.12) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.12) 1px, transparent 1px);
+  background-size: 33.33% 33.33%;
+}
+
+.pip-active-green { 
+  background-color: #a1d494; 
+  box-shadow: 0 0 10px #a1d494; 
+}
+.pip-active-orange { 
+  background-color: #ffb59d; 
+  box-shadow: 0 0 10px #ffb59d; 
+}
+.pip-active-red { 
+  background-color: #ffb4ab; 
+  box-shadow: 0 0 10px #ffb4ab; 
+}
+
+.diamond-active { 
+  fill: #a1d494; 
+  filter: drop-shadow(0 0 6px #a1d494); 
+}
+
+.field-texture {
+  background-image: radial-gradient(circle at center, rgba(161, 212, 148, 0.18) 0%, transparent 75%);
+}
+
+.trade-active { 
+  border: 2px dashed #a1d494; 
+  background: rgba(161, 212, 148, 0.05); 
+}
+
+/* Custom Scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #42493e;
+  border-radius: 9999px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #a1d494;
+}
+
+/* Material Symbols Adjustments */
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.material-symbols-outlined.fill-1 {
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Animation Utilities for Sports Broadcast Feed */
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  width: 200%;
+  animation: marquee 35s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
